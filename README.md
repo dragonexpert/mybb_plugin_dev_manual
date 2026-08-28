@@ -1,2 +1,24 @@
 # mybb_plugin_dev_manual
-MyBB plugin development manual with guides on hooks, ACP modules, settings, database design, caching, and secure coding. Drafted in Google Docs; exported PDF/MD versions live here. Issues welcome for suggestions and corrections.
+This repository hosts the stable PDF and Markdown versions of the MyBB Plugin Development Manual, a comprehensive guide for developers building plugins for the MyBB forum software.
+
+The manual covers core and advanced topics, including:
+
+Plugin structure and hooks
+
+ACP module development
+
+Settings and configuration patterns
+
+Database schema design and queries
+
+Caching and performance considerations
+
+Secure input handling and best practices
+
+Modern PHP compatibility guidance
+
+Drafting and rapid iteration are done in Google Docs. Once updates are finalized, they are exported and synced here as PDF and Markdown.
+
+Community feedback is welcome. Please use GitHub Issues to report corrections, suggest improvements, or request additional topics.
+
+See the LICENSE file for terms (MIT).
